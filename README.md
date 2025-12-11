@@ -1,5 +1,7 @@
 # Clear Logs Chrome Extension
 
+![Extension Icon](icon128.png)
+
 A Chrome Extension (Manifest V3) that cleans and formats raw logs by removing bundle filenames, line numbers, URLs, and React Native bundle paths.
 
 ## Features
@@ -37,12 +39,21 @@ A Chrome Extension (Manifest V3) that cleans and formats raw logs by removing bu
 ## Development
 
 The extension consists of:
+
 - `manifest.json` - Extension configuration (Manifest V3)
 - `popup.html` - Extension popup UI
 - `popup.js` - Log cleaning logic
 - `popup.css` - Styling
+- `icon16.png` - 16x16 icon for the extension
+- `icon64.png` - 64x64 icon for the extension (used as 48px in manifest)
+- `icon128.png` - 128x128 icon for the extension
 
-## Notes
+## Icons
 
-- Icons (icon16.png, icon48.png, icon128.png) are referenced in the manifest but not included. You can create simple icons or remove the icon references from manifest.json if needed.
+The extension includes three icon sizes:
 
+- **icon16.png** (16x16) - Used in the browser toolbar
+- **icon64.png** (64x64) - Used as the 48px icon in the extension management page
+- **icon128.png** (128x128) - Used in the Chrome Web Store and extension details
+
+All icons are referenced in `manifest.json` and are included in the repository.
