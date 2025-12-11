@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clear Logs</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Clear Logs</h1>
+    
+    <div class="input-section">
+      <label for="raw-logs">Paste raw logs:</label>
+      <textarea 
+        id="raw-logs" 
+        placeholder="Paste your raw logs here..."
+        rows="10"
+      ></textarea>
+    </div>
+    
+    <button id="clean-btn" class="clean-button">Clean Logs</button>
+    
+    <div class="result-section">
+      <label for="cleaned-logs">Cleaned logs:</label>
+      <textarea 
+        id="cleaned-logs" 
+        readonly
+        rows="10"
+        placeholder="Cleaned logs will appear here..."
+      ></textarea>
+      <button id="copy-btn" class="copy-button" style="display: none;">Copy to Clipboard</button>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
